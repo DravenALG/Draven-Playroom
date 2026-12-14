@@ -2,11 +2,11 @@
 
 ## [taishan_promotion_video](./taishan_promotion_video/) · 台山，见一面
 
-一封寄自广东台山的影像家书。46 秒里，一笔墨弧掠过台城骑楼的灯，变成上川岛的海岸、黄鳝饭的砂锅沿，最后落在一枚朱红的台山邮戳上。
+一封寄自广东台山的影像家书。46 秒里，一笔墨弧从台城骑楼的灯带出发，绕过台山一中的圆窗和黄鳝饭的砂锅沿，最后落成一枚朱红的台山邮戳。
 
 <p align="center">
   <a href="taishan_promotion_video/deliverables/Taishan_final_storyboard.jpg"><img src="docs/taicheng.jpg" width="32.6%" alt="台城步行街的弧形灯带"></a>
-  <a href="taishan_promotion_video/deliverables/Taishan_final_storyboard.jpg"><img src="docs/shangchuan.jpg" width="32.6%" alt="弧线中显影的上川岛海岸"></a>
+  <a href="taishan_promotion_video/deliverables/Taishan_final_storyboard.jpg"><img src="docs/taishan-school.jpg" width="32.6%" alt="弧线中显影的台山一中校舍"></a>
   <a href="taishan_promotion_video/deliverables/Taishan_final_storyboard.jpg"><img src="docs/eel-rice.jpg" width="32.6%" alt="台山黄鳝饭的砂锅沿"></a>
 </p>
 
