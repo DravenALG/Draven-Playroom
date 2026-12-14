@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.blend1
+
+# Keep the Blender scene, the 42 source frames and the original audio in the clone.
+build/*
+!build/Studio.blend
+!build/studio/
+build/studio/*
+!build/studio/*.png
+!build/music.wav
+!build/soundtrack.wav
+
+# The release contains the full-resolution film and downloadable production files.
+deliverables/*
+!deliverables/Taishan_final_cover.jpg
+!deliverables/Taishan_final_opening.jpg
+!deliverables/Taishan_final_preview.jpg
+!deliverables/Taishan_final_storyboard.jpg
